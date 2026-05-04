@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment files (NEVER commit these)
+.env
+server/.env
+
+# Build output (Railway builds this automatically)
+dist/
+
+# Uploaded files (use cloud storage in production)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS files
+.DS_Store
+*.log
+
+# Vite cache
+.vite/
